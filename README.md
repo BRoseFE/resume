@@ -4,4 +4,4 @@ This repository contains my current resume.
 
 ## Files
 
-- `Branson_Rose_Front_End_Developer.pdf` – Current resume
+- `Branson_Rose_Full_stack_Developer.pdf` – Current resume
